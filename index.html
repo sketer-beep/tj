@@ -27,7 +27,7 @@
     a { color: inherit; text-decoration: none; }
     button { font: inherit; }
     .site-header {
-      position: absolute; inset: 0 0 auto; z-index: 10;
+      position: sticky; inset: 0 0 auto; z-index: 10;
       min-height: 88px; display: flex; align-items: center; justify-content: space-between;
       gap: 28px; padding: 18px clamp(22px, 4vw, 64px);
       background: linear-gradient(180deg, rgba(3,9,15,.96), rgba(3,9,15,.76));
@@ -35,8 +35,8 @@
     }
     .brand { display: flex; align-items: center; gap: 14px; white-space: nowrap; font-weight: 750; }
     .brand-mark {
-      display: grid; place-items: center; width: 48px; height: 48px; border-radius: 13px;
-      background: var(--gold); color: #10151a; font-size: 25px; font-weight: 950; letter-spacing: -3px;
+      display: grid; place-items: center; width: 78px; height: 38px; border-radius: 13px;
+      background: var(--gold); color: #10151a; font-size: 15px; font-weight: 550; letter-spacing: 0px;
     }
     .brand-name { font-size: 19px; letter-spacing: -.35px; }
     .brand-name span { color: var(--gold); padding: 0 6px; }
@@ -58,7 +58,7 @@
     }
     .hero::before {
       content: ""; position: absolute; inset: 0; z-index: -2;
-      background-image: url("assets/hero.png"); background-position: center 43%; background-size: cover;
+      background-image: url("assets/hero_2.png"); background-position: center 43%; background-size: cover;
       transform: scale(1.005);
     }
     .hero::after {
@@ -101,6 +101,13 @@
       transition: transform .25s, border-color .25s;
     }
     .feature-card:hover { transform: translateY(-5px); border-color: rgba(255,198,75,.6); }
+    .feature-card img {
+      display: block; width: calc(100% + 60px); height: 190px;
+      margin: -30px -30px 25px; object-fit: cover;
+      border-radius: 19px 19px 0 0;
+    }
+    .feature-card { overflow: hidden; padding-top: 0; }
+    .feature-card .number { display: inline-block; }
     .feature-card .number { color: var(--gold); font-size: 12px; letter-spacing: .12em; font-weight: 800; }
     .feature-card h3 { margin: 25px 0 10px; font-size: 25px; }
     .feature-card p { color: var(--muted); line-height: 1.7; margin: 0; font-size: 15px; }
@@ -234,18 +241,21 @@
         <h2>Explore what moves us.</h2>
         <p>A home for curious minds, bold ideas, and the people shaping what comes next.</p>
       </div>
-      <div class="feature-grid">
+     <div class="feature-grid">
         <article class="feature-card">
+          <img src="https://6b11389018a582967cb068c8.imgix.net/sandbox/Maasai%20Heritage%20Beneath%20Mountain%20Skies.png" alt="People sharing culture and community traditions" loading="lazy">
           <span class="number">01 / CULTURE</span>
           <h3>Know your roots.</h3>
           <p>Stories, art, language, identity, and the traditions that connect generations and shape how we see the world.</p>
         </article>
         <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1586165368502-1bad197a6461?auto=format&fit=crop&w=1000&q=85" alt="Chess pieces arranged on a chessboard" loading="lazy">
           <span class="number">02 / CHESS</span>
           <h3>Think a few moves ahead.</h3>
           <p>Build patience, sharpen your strategy, learn from every position, and celebrate the game that brings minds together.</p>
         </article>
         <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85" alt="Technology circuit board and electronic components" loading="lazy">
           <span class="number">03 / TECH</span>
           <h3>Build what comes next.</h3>
           <p>Discover digital tools, emerging ideas, practical skills, and opportunities to shape a more inclusive technological future.</p>
